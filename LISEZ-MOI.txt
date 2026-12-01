@@ -1,0 +1,18 @@
+PROJET ANDROID : TURF SD12
+Package : com.monsite.monapp
+Application Web : TURF AI PRO — Édition Gemini (gemini-2.5-flash / gemini-2.5-pro)
+
+STRUCTURE INCLUSE (9 FICHIERS) :
+1. settings.gradle
+2. build.gradle
+3. gradle.properties
+4. app/build.gradle
+5. app/src/main/AndroidManifest.xml
+6. app/src/main/java/com/monsite/monapp/MainActivity.java
+7. app/src/main/assets/index.html
+8. .github/workflows/build-apk.yml
+9. LISEZ-MOI.txt
+
+COMPILATION & TÉLÉCHARGEMENT APK :
+- Poussez les 9 fichiers sur GitHub puis suivez la compilation depuis l'Étape 3 du générateur.
+- Une fois terminé, téléchargez APK-TURF_SD12.zip, extrayez app-debug.apk et installez-le sur Android.
